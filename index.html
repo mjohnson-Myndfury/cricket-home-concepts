@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Cricket Home redesign: three rounds of concepts</title>
-<meta name="description" content="Three rounds of Home concepts for the Cricket app, prepared for Mia by Matt Johnson, December 2026.">
+<title>Cricket Home redesign: four rounds of concepts</title>
+<meta name="description" content="Four rounds of Home concepts for the Cricket app, prepared for Mia by Matt Johnson, December 2026.">
 <meta name="theme-color" content="#0F3D2E">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -106,31 +106,31 @@ table.cmpt tbody th{white-space:nowrap}
 /* why */
 .reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:48px}
 .reason{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}.reason h3{font-size:20px;margin-bottom:8px}.reason p,.reason ul{margin:0;color:var(--muted);font-size:16px}.reason ul{padding-left:18px}
-.evo{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:8px 0 48px;counter-reset:e}
+.evo{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:8px 0 48px;counter-reset:e}
 .evo div{position:relative;padding:22px 22px 22px 0}.evo div::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--line)}.evo div:last-child::before{background:var(--green)}
 .evo b{display:block;font:800 13px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--green-text);margin-bottom:6px}.evo h3{font-size:21px;margin-bottom:6px}.evo p{margin:0;color:var(--muted);font-size:16px}
 ol.next{padding-left:22px;font-size:18px}ol.next li{margin:8px 0}
 footer{padding:40px 0 60px;color:var(--muted);font-size:15px}
 @media (max-width:900px){.collage,.today,.cols,.start,.reasons,.evo{grid-template-columns:1fr}.collage .big{grid-row:auto}.grid3,.patterns{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}.concept{padding:18px;border-radius:22px}section.block{padding:64px 0}.brand span{display:none}}
-@media (max-width:560px){.grid3,.patterns{grid-template-columns:1fr}ul.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:0 16px}.concept h3{font-size:24px}.cmp-ctl button{padding:6px 10px;font-size:13px}nav.main a{padding:8px 10px;font-size:14px}}</style>
+@media (max-width:560px){.grid3,.patterns{grid-template-columns:1fr}ul.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:0 16px}.concept h3{font-size:24px}.cmp-ctl button{padding:6px 10px;font-size:13px}nav.main a{padding:8px 10px;font-size:14px}}.r4callout{background:var(--soft);border:1px solid #CFE3D5;border-left:6px solid var(--deep);border-radius:18px;padding:22px 26px;margin:8px 0 8px}.r4callout h3{font-size:22px;margin:0 0 6px}.r4callout p{margin:0 0 8px}.r4callout ul{margin:0;padding-left:20px}.r4callout li{margin:6px 0}.chips.r4pal{grid-template-columns:repeat(6,minmax(0,1fr));margin-bottom:26px}.r4fig{margin:0 0 18px}.r4fig img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}.r4fig figcaption{color:var(--muted);font-size:15px;margin-top:8px}.r4note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:0 0 28px;font-size:16px}@media (max-width:900px){.chips.r4pal{grid-template-columns:repeat(3,minmax(0,1fr))}.evo{grid-template-columns:1fr 1fr}}@media (max-width:560px){.evo{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top" aria-label="Cricket Home redesign, back to top"><svg viewBox="0 0 48 48" width="32" height="32" aria-hidden="true" focusable="false"><path d="M18 11C16 6 12 4 9 4" stroke="#14532D" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M30 11C32 6 36 4 39 4" stroke="#14532D" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="9" cy="4.5" r="2.4" fill="#FF7A59"/><circle cx="39" cy="4.5" r="2.4" fill="#FF7A59"/><ellipse cx="24" cy="27" rx="18" ry="17" fill="#2E9E5B"/><ellipse cx="24" cy="30" rx="13" ry="11" fill="#5CC283" opacity=".55"/><circle cx="17" cy="23" r="5.6" fill="#fff"/><circle cx="31" cy="23" r="5.6" fill="#fff"/><circle cx="18" cy="24" r="3" fill="#1B1F1D"/><circle cx="30" cy="24" r="3" fill="#1B1F1D"/><circle cx="19" cy="22.8" r="1" fill="#fff"/><circle cx="31" cy="22.8" r="1" fill="#fff"/><ellipse cx="12.5" cy="31" rx="2.6" ry="1.7" fill="#FF7A59" opacity=".6"/><ellipse cx="35.5" cy="31" rx="2.6" ry="1.7" fill="#FF7A59" opacity=".6"/><path d="M20 32.5q4 3.2 8 0" stroke="#14532D" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Cricket Home redesign</span></a>
   <nav class="main" aria-label="Sections"><ul>
-    <li><a href="#today">Today</a></li><li><a href="#round-3">Round 3</a></li><li><a href="#round-2">Round 2</a></li><li><a href="#round-1">Round 1</a></li><li><a href="#why">Why</a></li>
+    <li><a href="#today">Today</a></li><li><a href="#round-4">Round 4</a></li><li><a href="#round-3">Round 3</a></li><li><a href="#round-2">Round 2</a></li><li><a href="#round-1">Round 1</a></li><li><a href="#why">Why</a></li>
   </ul></nav>
 </div></header>
 <main id="main">
 <section class="cover" id="top" aria-labelledby="cover-h"><div class="wrap">
   <div class="eyebrow">Design proposal · Cricket app</div>
-  <h1 id="cover-h">Cricket Home redesign: <em>three rounds of concepts</em></h1>
+  <h1 id="cover-h">Cricket Home redesign: <em>four rounds of concepts</em></h1>
   <div class="meta"><span class="pill">For Mia</span><span class="pill">December 2026</span><span class="pill">Prepared by Matt Johnson</span></div>
   <div class="collage">
-    <img class="big" src="assets/r3-1-discover-1600.webp" srcset="assets/r3-1-discover-1600.webp 1600w, assets/r3-1-discover-2400.webp 2400w" sizes="(min-width: 900px) 620px, 100vw" width="1600" height="893" alt="Preview of the Discover concept: a wall of things agents made, each with a Remix button" fetchpriority="high" decoding="async">
-    <img class="" src="assets/r3-5-rituals-1600.webp" srcset="assets/r3-5-rituals-1600.webp 1600w, assets/r3-5-rituals-2400.webp 2400w" sizes="(min-width: 900px) 460px, 100vw" width="1600" height="893" alt="Preview of the Rituals concept: a sunrise header and three daily moment cards" loading="lazy" decoding="async">
-    <img class="" src="assets/r3-2-companions-1600.webp" srcset="assets/r3-2-companions-1600.webp 1600w, assets/r3-2-companions-2400.webp 2400w" sizes="(min-width: 900px) 460px, 100vw" width="1600" height="893" alt="Preview of the Companions concept: friendly 3D clay characters for each agent" loading="lazy" decoding="async">
+    <img class="big" src="assets/r4-1-discover-1600.webp" srcset="assets/r4-1-discover-1600.webp 1600w, assets/r4-1-discover-2400.webp 2400w" sizes="(min-width: 900px) 620px, 100vw" width="1600" height="893" alt="Preview of the Round 4 Discover concept: agent story circles and a wall of things agents made, each with an orange Remix button" fetchpriority="high" decoding="async">
+    <img class="" src="assets/r4-5-rituals-1600.webp" srcset="assets/r4-5-rituals-1600.webp 1600w, assets/r4-5-rituals-2400.webp 2400w" sizes="(min-width: 900px) 460px, 100vw" width="1600" height="893" alt="Preview of the Round 4 Rituals concept: a peach-to-teal sky header and three daily moment cards" loading="lazy" decoding="async">
+    <img class="" src="assets/r4-2-companions-1600.webp" srcset="assets/r4-2-companions-1600.webp 1600w, assets/r4-2-companions-2400.webp 2400w" sizes="(min-width: 900px) 460px, 100vw" width="1600" height="893" alt="Preview of the Round 4 Companions concept: friendly clay characters on a dark background" loading="lazy" decoding="async">
   </div>
 </div></section>
 
@@ -151,10 +151,122 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:15px}
   </div>
 </div></section>
 
+<section class="block" id="round-4" aria-labelledby="r4-h"><div class="wrap">
+  <div class="eyebrow rec">★ Newest · Round 4</div>
+  <h2 id="r4-h">Round 4: Round 3, in Mia's high-contrast palette</h2>
+  <p class="lead">Everyone liked Round 3, so Round 4 keeps all five ideas, layouts and personalities and moves them into the colors Mia suggested. Then we pushed each one further with more social touches, clearer hierarchy and more polish. These aren't new directions; they're Round 3, refined.</p>
+  <div class="r4callout"><h3>Mia's color direction was the right call</h3><p>Mia asked that everything be high-contrast and ADA-safe, and pointed out that the current brand green doesn't hold up on dark backgrounds. Her palette fixes that:</p><ul><li><b>All body and small text meets WCAG AAA</b> (7:1 or better), checked by script on every piece of text in all five mockups.</li><li><b>The large bright-green headline word passes AAA for large text</b> (4.8:1 at 30px bold), and bright green isn't used for anything smaller.</li><li><b>The dark concepts, Companions and Live, use a dark-safe green, #86C76A</b> (7.8:1), so text on dark backgrounds passes too. The old green #1E8449 is only about 3.3:1 on dark grey, so we dropped it.</li><li><b>Orange is only ever a fill with dark text</b> (8.2:1). Orange text on light backgrounds, or white text on orange, would fail, so we don't use either.</li></ul></div>
+  <h3 style="font-size:24px;margin:28px 0 6px">The palette</h3>
+  <p class="muted" style="margin:0 0 6px">Sampled from Mia's reference, with two dark-screen additions.</p>
+  <ul class="chips r4pal" aria-label="Round 4 palette"><li><span class="sw" style="background:#F7F9F5" aria-hidden="true"></span><span class="cl"><b>Background</b><small>#F7F9F5 · light pages</small></span></li><li><span class="sw" style="background:#EEF3EA" aria-hidden="true"></span><span class="cl"><b>Soft panel</b><small>#EEF3EA · chips, quiet fills</small></span></li><li><span class="sw" style="background:#0B1410" aria-hidden="true"></span><span class="cl"><b>Ink</b><small>#0B1410 · headlines, text on orange</small></span></li><li><span class="sw" style="background:#2F3B33" aria-hidden="true"></span><span class="cl"><b>Body</b><small>#2F3B33 · body text</small></span></li><li><span class="sw" style="background:#234A0B" aria-hidden="true"></span><span class="cl"><b>Deep green</b><small>#234A0B · small green text</small></span></li><li><span class="sw" style="background:#3F7D17" aria-hidden="true"></span><span class="cl"><b>Bright green</b><small>#3F7D17 · large text only</small></span></li><li><span class="sw" style="background:#015A6C" aria-hidden="true"></span><span class="cl"><b>Teal</b><small>#015A6C · links, active chips</small></span></li><li><span class="sw" style="background:#F99241" aria-hidden="true"></span><span class="cl"><b>Orange</b><small>#F99241 · button fills, badges</small></span></li><li><span class="sw" style="background:#8F3A05" aria-hidden="true"></span><span class="cl"><b>Attention</b><small>#8F3A05 · 'Needs review'</small></span></li><li><span class="sw" style="background:#86C76A" aria-hidden="true"></span><span class="cl"><b>Green on dark</b><small>#86C76A · dark screens</small></span></li><li><span class="sw" style="background:#C9D4CC" aria-hidden="true"></span><span class="cl"><b>Secondary on dark</b><small>#C9D4CC · dark screens</small></span></li><li><span class="sw" style="background:#14201A" aria-hidden="true"></span><span class="cl"><b>Dark card</b><small>#14201A · dark screens</small></span></li></ul>
+  <figure class="r4fig"><img src="assets/r4-vs-r3-1600.webp" width="1600" height="418" alt="Round 4's five concepts in the top row above the same five Round 3 concepts in the bottom row, showing the move to Mia's palette" loading="lazy" decoding="async"><figcaption>Round 4 (top) over Round 3 (bottom). Each concept below also has its own Round 3 vs Round 4 slider.</figcaption></figure>
+  <p class="r4note"><b>Please note:</b> these are proposals for discussion; nothing has been built or changed in Cricket. People photos and the clay characters are AI-generated stand-ins, not real users or final art. Teammates appear only as initials or invented names.</p>
+  <article class="concept" id="r4-discover" aria-labelledby="r4-0-h">
+  <div class="concept-head"><span class="num">1</span><div><h3 id="r4-0-h">Discover</h3><p class="hook">A fresh feed of what your agents and team made, with one-tap Remix.</p></div></div>
+  <figure class="cmp" style="--pos:50%">
+    <div class="cmp-frame">
+      <img class="cmp-before" src="assets/r3-1-discover-1600.webp" width="1600" height="893" alt="Round 3 Discover, for comparison" loading="lazy" decoding="async">
+      <div class="cmp-after"><img class="" src="assets/r4-1-discover-1600.webp" srcset="assets/r4-1-discover-1600.webp 1600w, assets/r4-1-discover-2400.webp 2400w" sizes="(min-width: 1100px) 1040px, 100vw" width="1600" height="893" alt="Round 4 Discover concept: a deep green side menu, the headline 'Fresh for you, Matt' with Matt in bright green, a row of agent story circles with orange rings, a '3 teammates remixing now' pill, a teal 'For you' chip, and a wall of things agents made, each with an orange Remix button" fetchpriority="high" decoding="async"></div>
+      <div class="cmp-line" aria-hidden="true"><span></span></div>
+      <span class="cmp-lab l" aria-hidden="true">Round 3</span><span class="cmp-lab r" aria-hidden="true">Round 4</span>
+    </div>
+    <div class="cmp-ctl"><button type="button" data-v="100">Round 3</button><input type="range" min="0" max="100" value="50" aria-label="Compare Round 3 with Round 4 of the Discover concept. Lower values show more of Round 4, higher values show more of Round 3"><button type="button" data-v="0">Round 4</button></div>
+    <figcaption>Drag the slider or use the arrow keys to compare Round 3 with Round 4. Sample content; a proposal, not built. <a href="assets/r4-1-discover-2400.webp" target="_blank" rel="noopener">Open full size</a></figcaption>
+  </figure>
+  <div class="cols">
+    <div><h4>What we kept</h4><p>The left icon rail, &quot;Fresh for you, Matt&quot;, the ask bar, category chips and the wall of things agents and the team made, each with Remix.</p><h4>What changed color</h4><p>Stone canvas becomes #F7F9F5, the forest rail becomes deep green #234A0B, lime Remix pills and badges become orange with ink text, and the quote card becomes teal #015A6C.</p><h4>What we added</h4><p>An Instagram-style row of agent circles with an orange ring when an agent has something new, a &quot;3 teammates remixing now&quot; pill, NEW and TRENDING badges, save buttons, and &quot;Matt&quot; in bright green like Mia's green headline words.</p></div>
+    <div class="ds"><h4>Design system · Light</h4><p class="muted">Round 3's idea and fonts, in Mia's high-contrast palette</p><ul class="chips" aria-label="Color palette"><li><span class="sw" style="background:#F7F9F5" aria-hidden="true"></span><span class="cl"><b>Background</b><small>#F7F9F5 · canvas</small></span></li><li><span class="sw" style="background:#FFFFFF" aria-hidden="true"></span><span class="cl"><b>Cards</b><small>#FFFFFF · tiles</small></span></li><li><span class="sw" style="background:#234A0B" aria-hidden="true"></span><span class="cl"><b>Deep green</b><small>#234A0B · rail, small green text</small></span></li><li><span class="sw" style="background:#F99241" aria-hidden="true"></span><span class="cl"><b>Orange</b><small>#F99241 · Remix, NEW (ink text)</small></span></li><li><span class="sw" style="background:#015A6C" aria-hidden="true"></span><span class="cl"><b>Teal</b><small>#015A6C · active chip, quote card</small></span></li><li><span class="sw" style="background:#D6EEF3" aria-hidden="true"></span><span class="cl"><b>Teal tint</b><small>#D6EEF3 · social-proof pill</small></span></li><li><span class="sw" style="background:#0B1410" aria-hidden="true"></span><span class="cl"><b>Ink</b><small>#0B1410 · headlines</small></span></li><li><span class="sw" style="background:#3F7D17" aria-hidden="true"></span><span class="cl"><b>Bright green</b><small>#3F7D17 · large headline word only</small></span></li></ul>
+      <p class="fontline"><span style="font-family:'Syne', 'Arial Black', sans-serif;font-weight:800;letter-spacing:-0.01em" class="fs">Syne</span> <span class="plus">+</span> <span style="font-family:'Manrope', system-ui, sans-serif" class="fb">Manrope</span></p>
+      <dl><dt>Contrast</dt><dd>Ink on canvas 17.7:1, body 11.1:1, ink on orange 8.2:1, white on teal 7.8:1, captions on photo scrims 13.6:1 or better. The one pair under 7:1 is the 30px bright-green &quot;Matt&quot; at 4.8:1, which passes AAA for large text.</dd><dt>Rules</dt><dd>Orange is only a fill with dark text, never text on light and never under white text. The old brand green #1E8449 isn't used.</dd></dl>
+    </div>
+  </div>
+</article>
+<article class="concept" id="r4-companions" aria-labelledby="r4-1-h">
+  <div class="concept-head"><span class="num">2</span><div><h3 id="r4-1-h">Companions</h3><p class="hook">Your agents become characters you have a relationship with.</p></div></div>
+  <figure class="cmp" style="--pos:50%">
+    <div class="cmp-frame">
+      <img class="cmp-before" src="assets/r3-2-companions-1600.webp" width="1600" height="893" alt="Round 3 Companions, for comparison" loading="lazy" decoding="async">
+      <div class="cmp-after"><img class="" src="assets/r4-2-companions-1600.webp" srcset="assets/r4-2-companions-1600.webp 1600w, assets/r4-2-companions-2400.webp 2400w" sizes="(min-width: 1100px) 1040px, 100vw" width="1600" height="893" alt="Round 4 Companions concept on a near-black background: a big clay Cricket mascot saying 'Morning, Matt!', quick replies, an orange 12-day streak pill, crew character cards with orange level pills and one-line status, a level-up reward card and a React row" loading="lazy" decoding="async"></div>
+      <div class="cmp-line" aria-hidden="true"><span></span></div>
+      <span class="cmp-lab l" aria-hidden="true">Round 3</span><span class="cmp-lab r" aria-hidden="true">Round 4</span>
+    </div>
+    <div class="cmp-ctl"><button type="button" data-v="100">Round 3</button><input type="range" min="0" max="100" value="50" aria-label="Compare Round 3 with Round 4 of the Companions concept. Lower values show more of Round 4, higher values show more of Round 3"><button type="button" data-v="0">Round 4</button></div>
+    <figcaption>Drag the slider or use the arrow keys to compare Round 3 with Round 4. Sample content; a proposal, not built. <a href="assets/r4-2-companions-2400.webp" target="_blank" rel="noopener">Open full size</a></figcaption>
+  </figure>
+  <div class="cols">
+    <div><h4>What we kept</h4><p>The big clay Cricket mascot with &quot;Morning, Matt!&quot;, the speech bubble and quick replies, crew character cards with levels and bond bars, the level-up reward and Pick up where you left off.</p><h4>What changed color</h4><p>Stays dark, now on Mia's ink #0B1410 with deep green cards. Peach rewards become orange, online green becomes the dark-safe green #86C76A, and lavender secondary text becomes #C9D4CC.</p><h4>What we added</h4><p>Each crew card gets a one-line status (&quot;All caught up&quot;, &quot;Ready for review&quot;) and a NEW badge, level tags become orange pills, and a React row and &quot;3 cheers today&quot; pill add the social feel.</p></div>
+    <div class="ds"><h4>Design system · Dark</h4><p class="muted">Round 3's idea and fonts, in Mia's high-contrast palette</p><ul class="chips" aria-label="Color palette"><li><span class="sw" style="background:#0B1410" aria-hidden="true"></span><span class="cl"><b>Dark background</b><small>#0B1410 · page</small></span></li><li><span class="sw" style="background:#14201A" aria-hidden="true"></span><span class="cl"><b>Dark card</b><small>#14201A · crew cards</small></span></li><li><span class="sw" style="background:#86C76A" aria-hidden="true"></span><span class="cl"><b>Green on dark</b><small>#86C76A · status text</small></span></li><li><span class="sw" style="background:#F99241" aria-hidden="true"></span><span class="cl"><b>Orange</b><small>#F99241 · streak, levels (ink text)</small></span></li><li><span class="sw" style="background:#C9D4CC" aria-hidden="true"></span><span class="cl"><b>Secondary on dark</b><small>#C9D4CC · secondary text</small></span></li><li><span class="sw" style="background:#F7F9F5" aria-hidden="true"></span><span class="cl"><b>Off-white</b><small>#F7F9F5 · names, headline</small></span></li></ul>
+      <p class="fontline"><span style="font-family:'Gloock', Georgia, serif;font-weight:400;letter-spacing:-0.01em" class="fs">Gloock</span> <span class="plus">+</span> <span style="font-family:'Figtree', system-ui, sans-serif" class="fb">Figtree</span></p>
+      <dl><dt>Contrast</dt><dd>Dark-safe green #86C76A on dark cards 7.7 to 8.3:1, secondary text 8.9:1 or better, headline 14.7:1, ink on orange 8.2:1.</dd><dt>Rules</dt><dd>Orange is only a fill with dark text, never text on light and never under white text. The old brand green #1E8449 isn't used.</dd></dl>
+    </div>
+  </div>
+</article>
+<article class="concept" id="r4-live" aria-labelledby="r4-2-h">
+  <div class="concept-head"><span class="num">3</span><div><h3 id="r4-2-h">Live</h3><p class="hook">Watch your agents work in real time, and jump in whenever you like.</p></div></div>
+  <figure class="cmp" style="--pos:50%">
+    <div class="cmp-frame">
+      <img class="cmp-before" src="assets/r3-3-live-1600.webp" width="1600" height="893" alt="Round 3 Live, for comparison" loading="lazy" decoding="async">
+      <div class="cmp-after"><img class="" src="assets/r4-3-live-1600.webp" srcset="assets/r4-3-live-1600.webp 1600w, assets/r4-3-live-2400.webp 2400w" sizes="(min-width: 1100px) 1040px, 100vw" width="1600" height="893" alt="Round 4 Live concept on a dark background: an orange 'ON AIR · 3 agents working' pill, Research Scout writing a competitor brief with a price table and sources, a teammate comment, a step tracker with the current step outlined in orange, reactions, Pause and Jump in buttons, and a side column with Also live, Up next and 3h 20m saved" loading="lazy" decoding="async"></div>
+      <div class="cmp-line" aria-hidden="true"><span></span></div>
+      <span class="cmp-lab l" aria-hidden="true">Round 3</span><span class="cmp-lab r" aria-hidden="true">Round 4</span>
+    </div>
+    <div class="cmp-ctl"><button type="button" data-v="100">Round 3</button><input type="range" min="0" max="100" value="50" aria-label="Compare Round 3 with Round 4 of the Live concept. Lower values show more of Round 4, higher values show more of Round 3"><button type="button" data-v="0">Round 4</button></div>
+    <figcaption>Drag the slider or use the arrow keys to compare Round 3 with Round 4. Sample content; a proposal, not built. <a href="assets/r4-3-live-2400.webp" target="_blank" rel="noopener">Open full size</a></figcaption>
+  </figure>
+  <div class="cols">
+    <div><h4>What we kept</h4><p>The ON AIR pill, the big live stage where Research Scout writes a brief, the price table and sources, the step tracker, Pause and Jump in, and the Also live, Up next and time-saved column.</p><h4>What changed color</h4><p>Stays dark. The emerald glow becomes ink with deep green and teal glows, see-through glass becomes solid deep cards so text stays readable, mint becomes #86C76A and amber becomes orange.</p><h4>What we added</h4><p>A teammate comment on the live work (&quot;Jordan P.&quot;, an invented name), applause and fire reactions next to the progress bar, and the current step outlined in orange.</p></div>
+    <div class="ds"><h4>Design system · Dark</h4><p class="muted">Round 3's idea and fonts, in Mia's high-contrast palette</p><ul class="chips" aria-label="Color palette"><li><span class="sw" style="background:#0B1410" aria-hidden="true"></span><span class="cl"><b>Dark background</b><small>#0B1410 · page</small></span></li><li><span class="sw" style="background:#14201A" aria-hidden="true"></span><span class="cl"><b>Dark card</b><small>#14201A · stage, side cards</small></span></li><li><span class="sw" style="background:#0F1A15" aria-hidden="true"></span><span class="cl"><b>Inner panel</b><small>#0F1A15 · price table</small></span></li><li><span class="sw" style="background:#86C76A" aria-hidden="true"></span><span class="cl"><b>Green on dark</b><small>#86C76A · done, times, savings</small></span></li><li><span class="sw" style="background:#F99241" aria-hidden="true"></span><span class="cl"><b>Orange</b><small>#F99241 · ON AIR, Jump in (ink text)</small></span></li><li><span class="sw" style="background:#FFC58F" aria-hidden="true"></span><span class="cl"><b>Light orange</b><small>#FFC58F · 'Now' label</small></span></li><li><span class="sw" style="background:#C9D4CC" aria-hidden="true"></span><span class="cl"><b>Secondary on dark</b><small>#C9D4CC · secondary text</small></span></li></ul>
+      <p class="fontline"><span style="font-family:'Sora', system-ui, sans-serif;font-weight:600;letter-spacing:-0.02em" class="fs">Sora</span> <span class="plus">+</span> <span style="font-family:'IBM Plex Sans', system-ui, sans-serif" class="fb">IBM Plex Sans</span></p>
+      <dl><dt>Contrast</dt><dd>Small text 7.3:1 or better (green &quot;Done&quot; 7.3:1, &quot;Now&quot; 8.6:1, secondary 9.6 to 11.7:1), main text 15.8:1. The large 30px &quot;3h 20m&quot; is 6.0:1, which passes AAA for large text.</dd><dt>Rules</dt><dd>Orange is only a fill with dark text, never text on light and never under white text. The old brand green #1E8449 isn't used.</dd></dl>
+    </div>
+  </div>
+</article>
+<article class="concept" id="r4-studio" aria-labelledby="r4-3-h">
+  <div class="concept-head"><span class="num">4</span><div><h3 id="r4-3-h">Studio</h3><p class="hook">A giant, inspiring prompt with recipes you can remix.</p></div></div>
+  <figure class="cmp" style="--pos:50%">
+    <div class="cmp-frame">
+      <img class="cmp-before" src="assets/r3-4-studio-1600.webp" width="1600" height="893" alt="Round 3 Studio, for comparison" loading="lazy" decoding="async">
+      <div class="cmp-after"><img class="" src="assets/r4-4-studio-1600.webp" srcset="assets/r4-4-studio-1600.webp 1600w, assets/r4-4-studio-2400.webp 2400w" sizes="(min-width: 1100px) 1040px, 100vw" width="1600" height="893" alt="Round 4 Studio concept: the giant serif question 'What should we make today, Matt?' with 'make' highlighted in orange, over a soft teal, peach and light green glow, a prompt card with agent chips and an orange send button, starter chips, recipe cards with orange Use buttons, and Made this week with Ready and Needs review tags" loading="lazy" decoding="async"></div>
+      <div class="cmp-line" aria-hidden="true"><span></span></div>
+      <span class="cmp-lab l" aria-hidden="true">Round 3</span><span class="cmp-lab r" aria-hidden="true">Round 4</span>
+    </div>
+    <div class="cmp-ctl"><button type="button" data-v="100">Round 3</button><input type="range" min="0" max="100" value="50" aria-label="Compare Round 3 with Round 4 of the Studio concept. Lower values show more of Round 4, higher values show more of Round 3"><button type="button" data-v="0">Round 4</button></div>
+    <figcaption>Drag the slider or use the arrow keys to compare Round 3 with Round 4. Sample content; a proposal, not built. <a href="assets/r4-4-studio-2400.webp" target="_blank" rel="noopener">Open full size</a></figcaption>
+  </figure>
+  <div class="cols">
+    <div><h4>What we kept</h4><p>The giant serif question, the floating prompt card with agent chips, starter chips, Start from a recipe, and Made this week.</p><h4>What changed color</h4><p>The blue, orange and pink glow becomes a soft teal, peach and light green glow on #F7F9F5. The send button becomes orange with an ink arrow, links become teal, and &quot;make&quot; gets an orange marker highlight.</p><h4>What we added</h4><p>Recipe cards show which agent made them (icon plus color) with a one-tap orange &quot;Use&quot; button, Made this week gets Ready and Needs review tags, and both shelves get &quot;See all&quot; links.</p></div>
+    <div class="ds"><h4>Design system · Light</h4><p class="muted">Round 3's idea and fonts, in Mia's high-contrast palette</p><ul class="chips" aria-label="Color palette"><li><span class="sw" style="background:#F7F9F5" aria-hidden="true"></span><span class="cl"><b>Background</b><small>#F7F9F5 · canvas</small></span></li><li><span class="sw" style="background:#FFFFFF" aria-hidden="true"></span><span class="cl"><b>Cards</b><small>#FFFFFF · prompt, recipes</small></span></li><li><span class="sw" style="background:#F99241" aria-hidden="true"></span><span class="cl"><b>Orange</b><small>#F99241 · send, Use, highlight</small></span></li><li><span class="sw" style="background:#015A6C" aria-hidden="true"></span><span class="cl"><b>Teal</b><small>#015A6C · links</small></span></li><li><span class="sw" style="background:#D6EEF3" aria-hidden="true"></span><span class="cl"><b>Teal tint</b><small>#D6EEF3 · 'Ready' tag</small></span></li><li><span class="sw" style="background:#8F3A05" aria-hidden="true"></span><span class="cl"><b>Attention</b><small>#8F3A05 · 'Needs review'</small></span></li><li><span class="sw" style="background:#EEF3EA" aria-hidden="true"></span><span class="cl"><b>Soft panel</b><small>#EEF3EA · agent chips</small></span></li><li><span class="sw" style="background:#0B1410" aria-hidden="true"></span><span class="cl"><b>Ink</b><small>#0B1410 · headline</small></span></li></ul>
+      <p class="fontline"><span style="font-family:'Instrument Serif', Georgia, serif;font-weight:400;letter-spacing:-0.01em" class="fs">Instrument Serif</span> <span class="plus">+</span> <span style="font-family:'Inter', system-ui, sans-serif" class="fb">Inter</span></p>
+      <dl><dt>Contrast</dt><dd>Teal links 7.4:1, &quot;Needs review&quot; 7.6:1, &quot;Ready&quot; 7.8:1, ink on orange 8.2:1, body 11.1:1, headline 17.7:1.</dd><dt>Rules</dt><dd>Orange is only a fill with dark text, never text on light and never under white text. The old brand green #1E8449 isn't used.</dd></dl>
+    </div>
+  </div>
+</article>
+<article class="concept" id="r4-rituals" aria-labelledby="r4-4-h">
+  <div class="concept-head"><span class="num">5</span><div><h3 id="r4-4-h">Rituals</h3><p class="hook">Daily moments with your agents: morning brief, midday check-in, evening wrap.</p></div></div>
+  <figure class="cmp" style="--pos:50%">
+    <div class="cmp-frame">
+      <img class="cmp-before" src="assets/r3-5-rituals-1600.webp" width="1600" height="893" alt="Round 3 Rituals, for comparison" loading="lazy" decoding="async">
+      <div class="cmp-after"><img class="" src="assets/r4-5-rituals-1600.webp" srcset="assets/r4-5-rituals-1600.webp 1600w, assets/r4-5-rituals-2400.webp 2400w" sizes="(min-width: 1100px) 1040px, 100vw" width="1600" height="893" alt="Round 4 Rituals concept: a dawn peach to dusk teal sky band with 'Good afternoon, Matt', weekly show-up dots, a day timeline with a now marker, and Morning brief, Midday check-in and Evening wrap cards with sun and moon icons, orange buttons and teal toggles" loading="lazy" decoding="async"></div>
+      <div class="cmp-line" aria-hidden="true"><span></span></div>
+      <span class="cmp-lab l" aria-hidden="true">Round 3</span><span class="cmp-lab r" aria-hidden="true">Round 4</span>
+    </div>
+    <div class="cmp-ctl"><button type="button" data-v="100">Round 3</button><input type="range" min="0" max="100" value="50" aria-label="Compare Round 3 with Round 4 of the Rituals concept. Lower values show more of Round 4, higher values show more of Round 3"><button type="button" data-v="0">Round 4</button></div>
+    <figcaption>Drag the slider or use the arrow keys to compare Round 3 with Round 4. Sample content; a proposal, not built. <a href="assets/r4-5-rituals-2400.webp" target="_blank" rel="noopener">Open full size</a></figcaption>
+  </figure>
+  <div class="cols">
+    <div><h4>What we kept</h4><p>The sky band across the top, &quot;Good afternoon, Matt&quot;, weekly show-up dots, the day timeline with a now marker, and the Morning brief, Midday check-in and Evening wrap cards.</p><h4>What changed color</h4><p>The apricot, rose and lilac sky becomes a dawn-peach to dusk-teal sky. Green buttons become orange with ink text, toggles become teal, and the lilac evening card becomes soft teal.</p><h4>What we added</h4><p>Clearer time-of-day cues with sun and moon icons, a solid teal evening pill, and strong ink outlines on secondary buttons and the selected answer.</p></div>
+    <div class="ds"><h4>Design system · Light</h4><p class="muted">Round 3's idea and fonts, in Mia's high-contrast palette</p><ul class="chips" aria-label="Color palette"><li><span class="sw" style="background:#F7F9F5" aria-hidden="true"></span><span class="cl"><b>Background</b><small>#F7F9F5 · page</small></span></li><li><span class="sw" style="background:#FFFFFF" aria-hidden="true"></span><span class="cl"><b>Cards</b><small>#FFFFFF · moment cards</small></span></li><li><span class="sw" style="background:#F99241" aria-hidden="true"></span><span class="cl"><b>Orange</b><small>#F99241 · buttons (ink text)</small></span></li><li><span class="sw" style="background:#015A6C" aria-hidden="true"></span><span class="cl"><b>Teal</b><small>#015A6C · toggles, evening</small></span></li><li><span class="sw" style="background:#D6EEF3" aria-hidden="true"></span><span class="cl"><b>Teal tint</b><small>#D6EEF3 · evening card</small></span></li><li><span class="sw" style="background:#0B1410" aria-hidden="true"></span><span class="cl"><b>Ink</b><small>#0B1410 · text, outlines</small></span></li></ul>
+      <p class="fontline"><span style="font-family:'Unbounded', 'Arial Black', sans-serif;font-weight:600;letter-spacing:-0.02em" class="fs">Unbounded</span> <span class="plus">+</span> <span style="font-family:'Albert Sans', system-ui, sans-serif" class="fb">Albert Sans</span></p>
+      <dl><dt>Contrast</dt><dd>All text is ink or white on solid fills: ink on white 18.7:1, white on ink 18.7:1, ink on orange 8.2:1.</dd><dt>Rules</dt><dd>Orange is only a fill with dark text, never text on light and never under white text. The old brand green #1E8449 isn't used.</dd></dl>
+    </div>
+  </div>
+</article>
+</div></section>
+
 <section class="block" id="round-3" aria-labelledby="r3-h"><div class="wrap">
-  <div class="eyebrow rec">★ Recommended · Round 3</div>
+  <div class="eyebrow">Round 3 · the ideas Round 4 builds on</div>
   <h2 id="r3-h">Round 3: Engaging Home concepts</h2>
-  <p class="lead">Our strongest round. We studied the home screens and daily-return flows of the most successful AI apps, then built each concept around one proven reason people come back every day. Each has its own full visual system.</p>
+  <p class="lead">The round everyone liked, and the base for Round 4. We studied the home screens and daily-return flows of the most successful AI apps, then built each concept around one proven reason people come back every day. Each has its own full visual system.</p>
   <h3 style="font-size:24px;margin-bottom:6px">What the research showed</h3>
   <p class="muted" style="margin:0 0 18px">About 210 screens from ChatGPT, Claude, Perplexity, Character.AI, Replika, Pi, Gemini, Copilot, Grok, Manus, Lovable, v0, Midjourney, Suno, Granola and more, plus engagement leaders Pinterest, Discord, Duolingo and Finch.</p>
   <div class="patterns"><div class="pat"><h3>Always something new</h3><p>A living feed of fresh results, so opening the app is rewarding even with nothing to ask.</p><small>Perplexity Discover · Pinterest · Suno</small></div><div class="pat"><h3>See it, then remix it</h3><p>Seeing what others made teaches what's possible and gives a one-tap starting point.</p><small>Midjourney · Lovable · v0</small></div><div class="pat"><h3>Characters, not tools</h3><p>People come back to a who, not a what: friendly characters with names that grow.</p><small>Character.AI · Replika · Tolan · Finch</small></div><div class="pat"><h3>Gentle progress</h3><p>Streaks, levels and small rewards make showing up feel good, never like failing.</p><small>Duolingo · Tolan · Finch</small></div><div class="pat"><h3>Daily rituals</h3><p>Agents work on a schedule, so something useful is ready at set times.</p><small>ChatGPT tasks · Pi · Granola</small></div><div class="pat"><h3>Feels alive</h3><p>Seeing what's active right now creates a gentle 'come take a look' pull.</p><small>Discord · Manus</small></div><div class="pat"><h3>Easy to start</h3><p>A big friendly prompt with starter ideas is always one tap away.</p><small>Copilot · Grok · Lovable</small></div><div class="pat"><h3>Personal from day one</h3><p>Home reflects what you care about from the first minute.</p><small>Replika · Character.AI</small></div></div>
@@ -163,7 +275,7 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:15px}
   <figure class="cmp" style="--pos:50%">
     <div class="cmp-frame">
       <img class="cmp-before" src="assets/today-1280.webp" width="1600" height="893" alt="Today's Cricket Home, for comparison (names blurred)" loading="lazy" decoding="async">
-      <div class="cmp-after"><img class="" src="assets/r3-1-discover-1600.webp" srcset="assets/r3-1-discover-1600.webp 1600w, assets/r3-1-discover-2400.webp 2400w" sizes="(min-width: 1100px) 1040px, 100vw" width="1600" height="893" alt="Discover concept: a deep green side menu, the headline 'Fresh for you, Matt', category chips, and a Pinterest-style wall of things agents made (charts, a trip map, a moodboard, a product photo, logo ideas), each with a lime Remix button" fetchpriority="high" decoding="async"></div>
+      <div class="cmp-after"><img class="" src="assets/r3-1-discover-1600.webp" srcset="assets/r3-1-discover-1600.webp 1600w, assets/r3-1-discover-2400.webp 2400w" sizes="(min-width: 1100px) 1040px, 100vw" width="1600" height="893" alt="Discover concept: a deep green side menu, the headline 'Fresh for you, Matt', category chips, and a Pinterest-style wall of things agents made (charts, a trip map, a moodboard, a product photo, logo ideas), each with a lime Remix button" loading="lazy" decoding="async"></div>
       <div class="cmp-line" aria-hidden="true"><span></span></div>
       <span class="cmp-lab l" aria-hidden="true">Today</span><span class="cmp-lab r" aria-hidden="true">Discover</span>
     </div>
@@ -323,8 +435,8 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:15px}
 
 <section class="block" id="why" aria-labelledby="why-h"><div class="wrap">
   <div class="eyebrow">Our recommendation</div>
-  <h2 id="why-h">Why we're recommending Round 3</h2>
-  <p class="lead">Round 3 keeps the polish of round 2 and the structure of round 1, and adds the part Mia cares about most: a reason to come back every day.</p>
+  <h2 id="why-h">Why we're recommending Round 3's ideas, now as Round 4</h2>
+  <p class="lead">Round 3 keeps the polish of round 2 and the structure of round 1, and adds the part Mia cares about most: a reason to come back every day. Round 4 keeps all of that and makes it high-contrast and accessible in Mia's palette.</p>
   <div class="reasons">
     <div class="reason"><h3>Built on what already works</h3><p>Every concept borrows a habit loop proven by the most-used AI and social apps: fresh feeds, characters, live activity, easy starts and daily rituals.</p></div>
     <div class="reason"><h3>Five truly different options</h3><p>Each has its own color scheme, fonts, contrast and details, so the choice is about how Cricket should feel, not small tweaks.</p></div>
@@ -336,6 +448,7 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:15px}
     <div><b>Round 1</b><h3>Layout</h3><p>Five ways to arrange Home in one friendly style.</p></div>
     <div><b>Round 2</b><h3>Visual language</h3><p>Five distinct design systems: color, type, spacing and contrast.</p></div>
     <div><b>Round 3</b><h3>Engagement</h3><p>Five habit-forming hooks, each with its own full visual system.</p></div>
+    <div><b>Round 4</b><h3>Accessible polish</h3><p>Round 3 in Mia's high-contrast palette, with every text pair at WCAG AAA.</p></div>
   </div>
   <h3 style="font-size:24px;margin-bottom:4px">Suggested next steps</h3>
   <ol class="next">
@@ -346,7 +459,7 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:15px}
   </ol>
 </div></section>
 </main>
-<footer><div class="wrap"><p>Prepared by Matt Johnson for Mia · December 2026. These are design proposals with sample content; nothing has been built or changed in Cricket. Mobbin references may require a Mobbin sign-in.</p></div></footer>
+<footer><div class="wrap"><p>Prepared by Matt Johnson for Mia · December 2026. These are design proposals with sample content; nothing has been built or changed in Cricket. People photos and clay characters are AI-generated stand-ins. Mobbin references may require a Mobbin sign-in.</p></div></footer>
 <script>
 document.querySelectorAll('.cmp').forEach(function(f){var r=f.querySelector('input');function set(v){f.style.setProperty('--pos',v+'%');r.value=v;}r.addEventListener('input',function(){set(r.value)});f.querySelectorAll('button[data-v]').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-v'))})});});
 var links=[].slice.call(document.querySelectorAll('nav.main a'));var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
